@@ -25,6 +25,7 @@ function:
 #include "power_task.h"
 #include "remotevt03.h"
 #include "camera_Timematch.h"
+#include "hangar.h"
 
 /*初始化完成标志*/
 u8 Init_OK = 0;
@@ -92,6 +93,8 @@ void boardALLInit(void)
 	__enable_irq();
 	/*初始化完成*/
 	Init_OK = 1;
+
+	hangar.Init();
 }
 /***********End of file*****************  */
 
