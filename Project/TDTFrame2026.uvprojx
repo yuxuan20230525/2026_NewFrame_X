@@ -414,6 +414,16 @@
               <FileType>5</FileType>
               <FilePath>..\User\readme.txt</FilePath>
             </File>
+            <File>
+              <FileName>board.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\board.h</FilePath>
+            </File>
+            <File>
+              <FileName>schedule.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\User\schedule.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -438,6 +448,16 @@
               <FileName>power_task.cpp</FileName>
               <FileType>8</FileType>
               <FilePath>..\TDT_Task\src\power_task.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>hangar.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>..\TDT_Task\src\hangar.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>hangar.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\TDT_Task\inc\hangar.h</FilePath>
             </File>
           </Files>
         </Group>

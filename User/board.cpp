@@ -87,14 +87,14 @@ void boardALLInit(void)
     cameraTM.init();
 #endif
 
+	hangar.Init();
+	
 //	/*看门狗初始化-喂狗在LED*/
 	iwdgInit(4, 50);
 	/*  使能全局中断 */
 	__enable_irq();
 	/*初始化完成*/
 	Init_OK = 1;
-
-	hangar.Init();
 }
 /***********End of file*****************  */
 
