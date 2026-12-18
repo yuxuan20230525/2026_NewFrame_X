@@ -11,8 +11,10 @@ class Hangar
 		typedef enum 
 			{
 				Began = 0,
-				Void = 1,
+				Retreat,
+				Void,
 				Full,
+				Fault,
 			}State;
 		State state = Began;
 			
@@ -22,13 +24,20 @@ class Hangar
 			bool flag;
 		}Cmd;
 	
-		Cmd cmd;
+		Cmd cmd;//hangar.cmd.flag hangar.state
     private:
         Motor *motor = {}; // Example private member variable
 		PidParam InnerParam,OuterParam;
 			
 		void Input(void);
+		bool Find_error(void);
 		bool Find_Zero(void);
+		void Should_exit(void);
+		float Slow_Control(float ctrlPosition);
+			
+		float Out_Position = 0;
+		
+		uint16_t timeout_count = 0,Zero_count = 0,Find_count = 0,error_count = 0;
 };
 
 extern Hangar hangar;
