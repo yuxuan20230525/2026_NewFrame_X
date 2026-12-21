@@ -85,7 +85,7 @@ void boardALLInit(void)
 #if USE_CAMERATM
     cameraTM.init();
 #endif
-	sentinel.Init();
+	sentinel->Init();
 
 //	/*看门狗初始化-喂狗在LED*/
 	iwdgInit(4, 50);

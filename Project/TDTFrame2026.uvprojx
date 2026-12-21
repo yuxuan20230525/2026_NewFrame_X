@@ -474,6 +474,16 @@
               <FileType>5</FileType>
               <FilePath>..\TDT_Task\inc\task_virtual.h</FilePath>
             </File>
+            <File>
+              <FileName>Sentinel.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\TDT_Task\inc\Sentinel.h</FilePath>
+            </File>
+            <File>
+              <FileName>Sentinel.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>..\TDT_Task\src\Sentinel.cpp</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -947,6 +957,11 @@
               <FileName>dbus.h</FileName>
               <FileType>5</FileType>
               <FilePath>..\TDT_Device\inc\dbus.h</FilePath>
+            </File>
+            <File>
+              <FileName>DjiMotor.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\TDT_Device\inc\DjiMotor.h</FilePath>
             </File>
           </Files>
         </Group>
@@ -2440,21 +2455,6 @@
               <FileName>usbd_usr.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\USB_USER\src\usbd_usr.c</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>Add</GroupName>
-          <Files>
-            <File>
-              <FileName>Sentinel.cpp</FileName>
-              <FileType>8</FileType>
-              <FilePath>..\Add\Sentinel.cpp</FilePath>
-            </File>
-            <File>
-              <FileName>Sentinel.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>..\Add\Sentinel.h</FilePath>
             </File>
           </Files>
         </Group>

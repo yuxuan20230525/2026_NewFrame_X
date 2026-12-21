@@ -70,7 +70,7 @@ void TDT_Loop_1000Hz(void) // 1ms执行一次
 void TDT_Loop_500Hz(void) // 2ms执行一次
 {
 	Vision.vision_Send_Data();
-	sentinel.Update();
+	sentinel->Run();
 	MotorAllSend();
 }
 

@@ -1,8 +1,8 @@
 #ifndef __DEFINE__
 #define __DEFINE__
 
-#define IF_USE_DJIC 1
-#define IF_USE_V5_V5PLUS_V6 0
+#define IF_USE_DJIC 0
+#define IF_USE_V5_V5PLUS_V6 1
 
 #define USE_JUDGEMENT 0 // 是否使用裁判系统串口
 #define USE_TEMP_CTRL 1// 是否使用imu温控
